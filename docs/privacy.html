@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Privacy Policy — CleanTube</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #111318;
+      --dim: #646b77;
+      --border: rgba(15, 23, 42, 0.1);
+      --accent: #065fd4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0f11;
+        --card: #151619;
+        --text: #f2f3f5;
+        --dim: #8e95a2;
+        --border: rgba(255, 255, 255, 0.09);
+        --accent: #3ea6ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 80px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 36px 40px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.02em; }
+    h2 { margin: 28px 0 10px; font-size: 16px; letter-spacing: -0.015em; }
+    p, li { color: var(--text); }
+    .meta { margin: 0 0 24px; font-size: 13px; color: var(--dim); }
+    ul, ol { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      padding: 2px 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      main { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for CleanTube</h1>
+    <p class="meta">CleanTube — Subscription Manager for YouTube &middot; Last updated: 2026-11-22</p>
+
+    <p>
+      CleanTube is a local-first Chrome extension designed to organize your YouTube subscriptions, filter feeds,
+      track watched videos, customize themes, and export captions or chapters. We do not operate any backend servers,
+      user accounts, advertising networks, or analytics pipelines.
+    </p>
+
+    <h2>1. Data Handled by CleanTube</h2>
+    <ul>
+      <li><strong>Subscription &amp; Organization Data:</strong> Channel IDs, titles, handles, avatars, custom groups, tags, channel notes, muted channels, and playback speed preferences.</li>
+      <li><strong>Watch Progress &amp; Preferences:</strong> Video IDs and watched percentages, plus your feed filter, sort, layout, anti-clutter, and theme settings.</li>
+      <li><strong>Channel Activity Status:</strong> Public RSS upload timestamps used for active/stale/inactive badges and optional upload notifications.</li>
+    </ul>
+
+    <h2>2. How Data Is Stored</h2>
+    <ul>
+      <li><strong>Chrome Sync Storage (<code>chrome.storage.sync</code>):</strong> By default, groups, channel assignments, tags, and settings sync across your signed-in Chrome browsers via Google's Chrome Sync service.</li>
+      <li><strong>Local Storage (<code>chrome.storage.local</code>):</strong> Watched progress, channel health cache, Deck layouts, notification markers, and temporary dislike counts stay strictly on your device. You can switch all data to local-only storage anytime in Settings.</li>
+    </ul>
+
+    <h2>3. Network Requests &amp; Optional Third-Party Services</h2>
+    <p>CleanTube never transmits data to developer-owned servers, analytics tools, or advertisers.</p>
+    <ol>
+      <li><strong>YouTube (<code>https://*.youtube.com/*</code>):</strong> CleanTube reads your subscriptions, feeds, playlists, community posts, captions, and public RSS feeds directly from YouTube inside your browser session.</li>
+      <li><strong>Return YouTube Dislike (<code>https://returnyoutubedislikeapi.com/*</code>) &mdash; Opt-In Only:</strong> Disabled by default. Only if you manually turn on "Show thumbs-down counts" in Settings and approve the optional permission prompt does CleanTube send the public video ID of the currently open video to fetch community dislike estimates.</li>
+    </ol>
+
+    <h2>4. Data Sharing &amp; Selling</h2>
+    <p>
+      CleanTube never sells, rents, or transfers user data to third parties, and never uses data for advertising,
+      profiling, creditworthiness, or any purpose outside its core YouTube organization features.
+    </p>
+
+    <h2>5. Retention &amp; User Controls</h2>
+    <p>
+      You can export your data (JSON, OPML, CSV), clear watched history, revoke optional permissions, or delete all
+      stored CleanTube data at any time from <strong>CleanTube Settings &rarr; Backup &amp; restore &rarr; Reset all CleanTube data</strong>.
+      Uninstalling the extension removes all local extension data automatically.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      For privacy questions or support, please open an issue at
+      <a href="https://github.com/prashanth-cn/cleantube-releases/issues">github.com/prashanth-cn/cleantube-releases/issues</a>.
+    </p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>CleanTube — Subscription Manager for YouTube</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #111318;
+      --dim: #646b77;
+      --border: rgba(15, 23, 42, 0.1);
+      --accent: #065fd4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0f11;
+        --card: #151619;
+        --text: #f2f3f5;
+        --dim: #8e95a2;
+        --border: rgba(255, 255, 255, 0.09);
+        --accent: #3ea6ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 20px 80px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 36px 40px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.02em; }
+    .sub { margin: 0 0 24px; color: var(--dim); }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 9px 16px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 14px;
+    }
+    a.btn.primary {
+      background: var(--accent);
+      border-color: transparent;
+      color: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      a.btn.primary { color: #0b0d10; }
+    }
+    a.btn:hover { opacity: 0.9; }
+    @media (max-width: 600px) {
+      main { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>CleanTube</h1>
+    <p class="sub">Local-first subscription manager, feed filter, theme engine, and export pack for YouTube.</p>
+    <p>
+      Organize YouTube channels into nested groups, filter feeds without noise, track watched videos,
+      customize YouTube themes, and export captions or chapters — with zero accounts and zero tracking.
+    </p>
+    <nav>
+      <a class="btn primary" href="https://github.com/prashanth-cn/cleantube-releases/releases/latest">Latest Release</a>
+      <a class="btn" href="privacy.html">Privacy Policy</a>
+      <a class="btn" href="https://github.com/prashanth-cn/cleantube-releases/issues">Support &amp; Issues</a>
+    </nav>
+  </main>
+</body>
+</html>
