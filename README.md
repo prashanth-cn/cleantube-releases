@@ -1,6 +1,22 @@
-# CleanTube — Subscription Manager for YouTube
+<p align="center">
+  <img src="docs/icon.svg" alt="CleanTube" width="72" height="72" />
+</p>
 
-CleanTube is a local-first Chrome extension that organizes your YouTube subscriptions into nested groups, filters noisy feeds, tracks watched videos, customizes YouTube themes, and exports transcripts and chapters — with zero accounts, zero tracking, and zero paywalls.
+<h1 align="center">CleanTube — Subscription Manager for YouTube</h1>
+
+<p align="center">
+  Local-first Chrome extension to organize YouTube subscriptions into nested groups, filter noisy feeds, track watched videos, customize themes, and export transcripts — zero accounts, zero paywalls, zero tracking.
+</p>
+
+<p align="center">
+  <a href="https://github.com/prashanth-cn/cleantube-releases/releases/latest"><strong>Download Latest Release</strong></a> &middot;
+  <a href="https://prashanth-cn.github.io/cleantube-releases/support.html#donate"><strong>Support &amp; Donate</strong></a> &middot;
+  <a href="https://github.com/prashanth-cn/cleantube-releases/issues/new/choose"><strong>Send Feedback</strong></a> &middot;
+  <a href="https://github.com/prashanth-cn/cleantube-releases/discussions"><strong>Discussions</strong></a> &middot;
+  <a href="https://prashanth-cn.github.io/cleantube-releases/privacy.html"><strong>Privacy Policy</strong></a>
+</p>
+
+---
 
 ## Features
 
@@ -24,13 +40,20 @@ Download the latest release ZIP from the [**Releases**](https://github.com/prash
 4. Click **Load unpacked** and select the unzipped folder.
 5. Open YouTube, click the CleanTube toolbar icon, and select **Import subscriptions**.
 
+## Support CleanTube
+
+Every feature in CleanTube is free and runs locally in your browser. If CleanTube makes YouTube calmer and saves you time, you can support ongoing development:
+
+- [**Support & Donate Page**](https://prashanth-cn.github.io/cleantube-releases/support.html#donate) (GitHub Sponsors & tip options)
+
+## Feedback & Community
+
+- **Bug reports & feature requests:** [Open an issue](https://github.com/prashanth-cn/cleantube-releases/issues/new/choose)
+- **Questions, custom theme sharing & roadmap ideas:** [GitHub Discussions](https://github.com/prashanth-cn/cleantube-releases/discussions)
+
 ## Privacy
 
-CleanTube operates locally in your browser with **no backend server, no accounts, and no analytics**.
+CleanTube has **no backend server, no accounts, and no analytics**.
 
 - Web version: [Privacy Policy](https://prashanth-cn.github.io/cleantube-releases/privacy.html)
 - Markdown version: [PRIVACY.md](PRIVACY.md)
-
-## Support & Feedback
-
-Found a bug or have a feature suggestion? Open an issue in [**Issues**](https://github.com/prashanth-cn/cleantube-releases/issues).

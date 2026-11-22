@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report a broken feature, theme contrast glitch, or YouTube layout change.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce this on YouTube?
+      placeholder: |
+        1. Open YouTube Subscriptions
+        2. Select theme / group
+        3. Observe...
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: CleanTube & Chrome version
+      placeholder: "e.g., CleanTube v1.0.0, Chrome 134 on macOS"
+    validations:
+      required: false
+  - type: input
+    id: theme
+    attributes:
+      label: Active CleanTube theme & YouTube appearance
+      placeholder: "e.g., Catppuccin Latte, YouTube Dark Mode"
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or extra details
+      description: Drag and drop a screenshot if helpful.
+    validations:
+      required: false

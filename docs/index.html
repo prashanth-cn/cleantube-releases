@@ -4,6 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
   <title>CleanTube — Subscription Manager for YouTube</title>
   <style>
     :root {
@@ -13,7 +14,9 @@
       --text: #111318;
       --dim: #646b77;
       --border: rgba(15, 23, 42, 0.1);
-      --accent: #065fd4;
+      --accent: #d93d42;
+      --on-accent: #ffffff;
+      --accent-soft: rgba(217, 61, 66, 0.1);
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -22,13 +25,15 @@
         --text: #f2f3f5;
         --dim: #8e95a2;
         --border: rgba(255, 255, 255, 0.09);
-        --accent: #3ea6ff;
+        --accent: #ff5a5f;
+        --on-accent: #0f0f11;
+        --accent-soft: rgba(255, 90, 95, 0.14);
       }
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 48px 20px 80px;
+      padding: 52px 20px 84px;
       font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       font-size: 15px;
       line-height: 1.65;
@@ -36,15 +41,27 @@
       background: var(--bg);
     }
     main {
-      max-width: 640px;
+      max-width: 660px;
       margin: 0 auto;
       padding: 36px 40px;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 16px;
     }
-    h1 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.02em; }
-    .sub { margin: 0 0 24px; color: var(--dim); }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      flex: 0 0 auto;
+    }
+    h1 { margin: 0; font-size: 24px; letter-spacing: -0.025em; line-height: 1.2; }
+    .sub { margin: 3px 0 0; font-size: 13.5px; color: var(--dim); }
     nav {
       display: flex;
       flex-wrap: wrap;
@@ -61,14 +78,13 @@
       text-decoration: none;
       font-weight: 500;
       font-size: 14px;
+      transition: opacity 120ms ease, border-color 120ms ease;
     }
     a.btn.primary {
       background: var(--accent);
       border-color: transparent;
-      color: #ffffff;
-    }
-    @media (prefers-color-scheme: dark) {
-      a.btn.primary { color: #0b0d10; }
+      color: var(--on-accent);
+      font-weight: 600;
     }
     a.btn:hover { opacity: 0.9; }
     @media (max-width: 600px) {
@@ -78,16 +94,24 @@
 </head>
 <body>
   <main>
-    <h1>CleanTube</h1>
-    <p class="sub">Local-first subscription manager, feed filter, theme engine, and export pack for YouTube.</p>
+    <div class="brand">
+      <img src="icon.svg" alt="CleanTube logo" width="44" height="44" />
+      <div>
+        <h1>CleanTube</h1>
+        <p class="sub">Subscription Manager for YouTube</p>
+      </div>
+    </div>
     <p>
-      Organize YouTube channels into nested groups, filter feeds without noise, track watched videos,
-      customize YouTube themes, and export captions or chapters — with zero accounts and zero tracking.
+      Organize YouTube channels into nested groups, filter noisy feeds, track watched videos,
+      customize YouTube themes, and export captions or chapters — 100% local in your browser with
+      zero accounts, zero paywalls, and zero tracking.
     </p>
     <nav>
       <a class="btn primary" href="https://github.com/prashanth-cn/cleantube-releases/releases/latest">Latest Release</a>
+      <a class="btn" href="support.html#donate">Support &amp; Donate</a>
+      <a class="btn" href="https://github.com/prashanth-cn/cleantube-releases/issues/new/choose">Send Feedback</a>
+      <a class="btn" href="https://github.com/prashanth-cn/cleantube-releases/discussions">Discussions</a>
       <a class="btn" href="privacy.html">Privacy Policy</a>
-      <a class="btn" href="https://github.com/prashanth-cn/cleantube-releases/issues">Support &amp; Issues</a>
     </nav>
   </main>
 </body>

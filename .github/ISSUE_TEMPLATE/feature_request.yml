@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an improvement, new workflow, or theme idea for CleanTube.
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow or problem would this solve?
+      description: Describe what you're trying to do on YouTube today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed idea
+      description: How should it work inside CleanTube?
+    validations:
+      required: false
