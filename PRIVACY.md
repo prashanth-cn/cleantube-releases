@@ -1,57 +1,56 @@
-# Privacy Policy for CleanTube — Subscription Manager for YouTube
+# Privacy Policy for CleanTube
 
-Last updated: 2026-12-07
+Effective date: December 7, 2026
 
-CleanTube is a local-first browser extension designed to help you organize your YouTube subscriptions, filter feeds, track watched videos, customize themes, and export captions or chapters. We do not operate any backend servers, user accounts, advertising networks, or analytics pipelines.
+CleanTube ("the Extension") is a browser extension for organizing YouTube subscriptions, filtering feeds, tracking watched videos, applying themes, and exporting captions or chapters. CleanTube does not operate a backend server, collect analytics, serve advertisements, or require a CleanTube user account.
 
-## What Data CleanTube Handles
+## 1. Data the Extension Handles
 
-CleanTube stores and processes only the data needed for the features you actively use:
+CleanTube processes only the data required for the features you enable:
 
-- **Subscription & Organization Data:** Channel IDs, display names, handles, avatars, custom groups/folders, channel tags, channel notes, muted channel IDs, and per-group or per-channel playback speed preferences.
-- **Watch Progress & Feed Preferences:** Video IDs and watch-completion percentages for videos you watch or mark as watched, plus your feed filter, sort, layout, anti-clutter, and theme preferences.
-- **Channel Activity Status:** The timestamp of each subscribed channel's most recent public upload (used to indicate active, stale, or inactive channels and optional upload notifications).
-- **Cloud Sync Credentials (only if you set up cloud sync):** For 1-click Google Drive sign-in on Chrome, OAuth tokens are managed and refreshed directly by Chrome (`chrome.identity`) and are not saved in CleanTube's storage. If you manually enter a token, GitHub Gist token, or WebDAV address, username, and password, those credentials — plus your optional encryption passphrase and a random device ID — are stored locally on your device.
-- **Backup Exports:** JSON, OPML, CSV, transcript (`.txt`/`.srt`), and Markdown files you explicitly choose to download to your device.
+- **Subscription and organization data:** Channel IDs, names, handles, avatar URLs, custom groups, tags, channel notes, muted channel IDs, and per-group or per-channel playback preferences.
+- **Watched state and settings:** Video IDs and watch completion percentages, along with your feed filter, sort, layout, focus, and theme settings.
+- **Channel activity status:** The timestamp of each subscribed channel's latest public upload, read from YouTube's public RSS feeds, to display active, stale, or inactive indicators and optional upload notifications.
+- **Cloud sync credentials (optional):** Only used if you configure cross-browser sync. When using Google Drive sign-in on Chrome, OAuth tokens are issued and refreshed by Chrome's `chrome.identity` API and are not written to CleanTube storage. If you manually enter a token, GitHub Gist token, or WebDAV URL, username, and password, those credentials, your optional encryption passphrase, and a random device identifier are stored locally in your browser.
+- **Exported files:** JSON, OPML, CSV, `.txt`, `.srt`, and Markdown files generated locally on demand when you download or copy them.
 
-## How Data Is Stored
+## 2. How Data Is Stored
 
-- **Chrome Sync Storage (`chrome.storage.sync`):** By default, your groups, channel organization metadata, tags, and settings are stored in Chrome's built-in Sync storage so they stay available across your signed-in Chrome browsers. This includes channel notes and your Deck layout. When Sync is enabled, Google's Chrome Sync infrastructure stores and synchronizes this data under your Google account.
-- **Local Browser Storage (`chrome.storage.local`):** Larger, machine-local datasets — watched video progress, channel activity status, notification seen-video markers, and temporary dislike count cache — stay on your device unless you turn on cloud sync (below), which can include watched progress. Cloud sync credentials and your encryption passphrase are also kept here, unencrypted. They are never included in backups or synced data; credentials are sent only to the provider they belong to. If your organization data grows beyond Chrome Sync's 100 KB quota (or if you choose "This device only" in Settings), CleanTube automatically switches to local-only storage.
+- **Browser Sync Storage (`chrome.storage.sync`):** By default, your groups, channel organization data, tags, notes, Deck layout, and settings are stored in Chrome Sync so they stay available across browsers signed into the same profile. If your data exceeds Chrome Sync's 100 KB quota, or if you select "This device only" in Settings, CleanTube stores everything locally instead.
+- **Local Browser Storage (`chrome.storage.local`):** Larger, device-local records (watched progress, channel activity status, notification markers, and temporary dislike count cache) remain on your device unless you enable cloud sync with watched history included. Manually entered cloud sync credentials and encryption passphrases are stored locally on your device, are excluded from backups and synced snapshots, and are sent only to the storage provider you configured.
 
-## Network Requests & Third-Party Services
+## 3. Network Requests and Third-Party Services
 
-CleanTube does **not** send any data to CleanTube-operated servers or any analytics/tracking services.
+CleanTube does not transmit data to developer-owned servers or analytics services. Network requests are limited to the following:
 
-1. **YouTube (`https://*.youtube.com/*`):** While you browse YouTube, CleanTube reads your subscription list, channel uploads, playlists, community posts, captions, and chapters directly from YouTube using your existing signed-in browser session, and reads public YouTube RSS feeds (`https://www.youtube.com/feeds/videos.xml`) for channel activity checks and optional upload notifications.
-2. **Return YouTube Dislike (`https://returnyoutubedislikeapi.com/*`) — Strictly Opt-In:** This feature is **off by default**. If you explicitly enable "Show thumbs-down counts" in Settings and grant the optional host permission, CleanTube sends only the public YouTube video ID of the video you are currently watching to `https://returnyoutubedislikeapi.com/votes` to retrieve community-estimated dislike counts. No cookies, account identifiers, or personal browsing history are sent. See the [Return YouTube Dislike privacy policy](https://returnyoutubedislike.com/privacy) for details.
-3. **Optional Cloud Sync — Off by Default:** CleanTube uploads nothing to a cloud provider unless you choose one in Settings, enter your own credentials, and grant that host's optional permission. We do not receive this data.
-   - **What is uploaded:** your groups, channels, tags, notes, settings, Deck layout, the device ID and browser type, and your **watched video history**. Watched history is included by default; turn off "Include watched history in cloud sync" to leave it out.
-   - **When:** when you press a sync button and, with auto-sync on (the default once a provider is set up), about every 15 minutes while a YouTube tab is open.
-   - **Encryption:** every transfer to an internet host uses HTTPS. End-to-end encryption (AES-GCM-256) is optional and **off by default**. Without it, your provider can read the synced data.
-   - **Google Drive (`https://www.googleapis.com/*` + optional `identity` permission):** one file in your Drive's hidden app-data folder (`drive.appdata` scope). CleanTube cannot see or access any other files in your Google Drive. CleanTube's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
-   - **GitHub Gist (`https://api.github.com/*`):** one secret Gist in your account. Secret Gists are unlisted, not private: anyone with the link can read them. We recommend turning on encryption.
-   - **WebDAV (`https://*/*`, requested only for the host you enter):** one file on the server you choose.
-   - Each provider handles the data under its own privacy policy.
-4. **Support Requests:** "Open pre-filled issue" opens a public GitHub issue form containing the text you typed and, if you leave it ticked, a diagnostic snapshot (CleanTube version, browser, platform, theme, and YouTube page-layout flags). Opening the form sends that text to GitHub in the page address; the issue becomes public only if you submit it.
+1. **YouTube (`https://*.youtube.com/*`):** CleanTube reads your subscriptions, feeds, playlists, community posts, captions, and chapters directly from YouTube using your existing browser session, and fetches public RSS feeds (`https://www.youtube.com/feeds/videos.xml`) for channel activity checks and optional upload notifications.
+2. **Return YouTube Dislike (`https://returnyoutubedislikeapi.com/*`), opt-in only:** Disabled by default. If you enable "Show thumbs-down counts" in Settings and grant the optional host permission, CleanTube sends only the public YouTube video ID of the video you are viewing to `https://returnyoutubedislikeapi.com/votes`. No cookies, account details, or browsing history are sent. See the [Return YouTube Dislike privacy policy](https://returnyoutubedislike.com/privacy).
+3. **Cloud Sync, opt-in only:** Disabled by default. CleanTube uploads data to a cloud provider only after you select a provider in Settings, authenticate or enter credentials, and grant the required optional permissions.
+   - **Data uploaded:** Your groups, channels, tags, notes, settings, Deck layout, random device ID, browser engine type, and watched video history. Watched history is included by default and can be excluded in Settings.
+   - **Sync timing:** On manual sync and, when auto-sync is enabled, approximately every 15 minutes in the background.
+   - **Transport and encryption:** All transfers use HTTPS. Client-side AES-GCM-256 end-to-end encryption is available in Settings (off by default). If left off, the storage provider can read the stored JSON file under its own privacy policy.
+   - **Google Drive (`https://www.googleapis.com/*` and optional `identity` permission):** Reads and writes a single JSON file in your Drive's hidden `appDataFolder` using the `https://www.googleapis.com/auth/drive.appdata` scope. CleanTube cannot view or access any other files in your Google Drive. CleanTube's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+   - **GitHub Gist (`https://api.github.com/*`):** Reads and writes a single secret Gist in your GitHub account. Secret Gists are unlisted rather than private; enabling encryption is recommended.
+   - **WebDAV (`https://*/*`, requested only for the specific origin you enter):** Reads and writes a single file at the URL you configure.
+4. **Support and Diagnostics:** Clicking "Open pre-filled issue" opens a GitHub issue form pre-populated with your message and, if checked, non-personal diagnostic metadata (extension version, browser, platform, active theme, and YouTube layout flags). Nothing is submitted unless you post the issue on GitHub.
 
-## Data Sharing & Selling
+## 4. Data Sharing and Use Restrictions
 
-- CleanTube does **not** sell or rent user data. It transfers data to a third party only for the features above that you turn on or use.
-- CleanTube does **not** use user data for advertising, profiling, creditworthiness, or any purpose unrelated to the extension's core YouTube organization features.
+- CleanTube does not sell, rent, or trade user data.
+- CleanTube does not transfer user data to third parties except as strictly required for the optional services you explicitly enable above.
+- CleanTube does not use user data for advertising, user profiling, creditworthiness, or any purpose outside its YouTube organization features.
 
-## Data Retention & Your Controls
+## 5. Retention and User Controls
 
-- All data remains under your control in your browser for as long as CleanTube is installed.
-- You can export your data (JSON, OPML, CSV), clear your watched history, turn off cloud sync, revoke optional permissions, or permanently erase all stored CleanTube data at any time from **CleanTube Settings → Backup & restore → Reset all CleanTube data**.
-- Resetting or uninstalling CleanTube does not delete a copy already synced to your cloud provider. Delete that file or Gist in your provider account, and revoke the token there.
-- Uninstalling CleanTube automatically removes all locally stored extension data from your browser.
+- Your data remains in your browser for as long as CleanTube is installed.
+- At any time, you can export your data (JSON, OPML, CSV), clear watched history, disconnect or disable cloud sync, revoke optional permissions in browser settings, or erase all stored CleanTube data from **Settings > Backup & restore > Reset all CleanTube data**.
+- Uninstalling CleanTube deletes all locally stored extension data from your browser.
+- Resetting or uninstalling CleanTube does not remove files already synced to your own Google Drive, GitHub Gist, or WebDAV server. Remove those files or revoke access directly in your provider account if desired.
 
-## Changes to This Policy
+## 6. Changes to This Policy
 
-If CleanTube's data handling changes in a future release, this policy and the Chrome Web Store data disclosure will be updated before the new version is published.
+If CleanTube's data handling changes in a future version, this policy and the Chrome Web Store privacy disclosures will be updated before release.
 
-## Contact
+## 7. Contact
 
-For privacy questions or support requests, email `cleantube.support@gmail.com` or open an issue at:
-https://github.com/prashanth-cn/cleantube-releases/issues
+For privacy inquiries or support, email [cleantube.support@gmail.com](mailto:cleantube.support@gmail.com) or open an issue at [github.com/prashanth-cn/cleantube-releases/issues](https://github.com/prashanth-cn/cleantube-releases/issues).
