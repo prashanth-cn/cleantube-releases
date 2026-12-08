@@ -1,5 +1,5 @@
 name: Feature Request
-description: Suggest an improvement, new workflow, or theme idea for CleanTube.
+description: Suggest an improvement, new workflow, or theme idea for BentoTube.
 title: "[Idea]: "
 labels: ["enhancement"]
 body:
@@ -14,6 +14,6 @@ body:
     id: proposal
     attributes:
       label: Proposed idea
-      description: How should it work inside CleanTube?
+      description: How should it work inside BentoTube?
     validations:
       required: false

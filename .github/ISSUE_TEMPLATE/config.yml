@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Community Discussions & Q&A
-    url: https://github.com/prashanth-cn/cleantube-releases/discussions
+    url: https://github.com/prashanth-cn/bentotube-releases/discussions
     about: Ask questions, share custom themes, or vote on upcoming ideas.
-  - name: Support CleanTube (Donations)
-    url: https://prashanth-cn.github.io/cleantube-releases/support.html#donate
-    about: Support ongoing independent development of CleanTube.
+  - name: Support BentoTube (Donations)
+    url: https://prashanth-cn.github.io/bentotube-releases/support.html#donate
+    about: Support ongoing independent development of BentoTube.

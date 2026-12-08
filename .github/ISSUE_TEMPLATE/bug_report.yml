@@ -24,14 +24,14 @@ body:
   - type: input
     id: versions
     attributes:
-      label: CleanTube & Chrome version
-      placeholder: "e.g., CleanTube v1.0.0, Chrome 134 on macOS"
+      label: BentoTube & Chrome version
+      placeholder: "e.g., BentoTube v1.1.1, Chrome 134 on macOS"
     validations:
       required: false
   - type: input
     id: theme
     attributes:
-      label: Active CleanTube theme & YouTube appearance
+      label: Active BentoTube theme & YouTube appearance
       placeholder: "e.g., Catppuccin Latte, YouTube Dark Mode"
     validations:
       required: false

@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="docs/icon.svg" alt="CleanTube" width="72" height="72" />
+  <img src="docs/icon.svg" alt="BentoTube" width="72" height="72" />
 </p>
 
-<h1 align="center">CleanTube: Subscription Manager for YouTube</h1>
+<h1 align="center">BentoTube: Subscription Manager for YouTube</h1>
 
 <p align="center">
   A local-first browser extension for organizing YouTube subscriptions into nested groups, filtering feeds, tracking watched videos, applying themes, and exporting transcripts.
 </p>
 
 <p align="center">
-  <a href="https://github.com/prashanth-cn/cleantube-releases/releases/latest"><strong>Latest Release</strong></a> &middot;
-  <a href="https://prashanth-cn.github.io/cleantube-releases/support.html#donate"><strong>Support</strong></a> &middot;
-  <a href="https://github.com/prashanth-cn/cleantube-releases/issues/new/choose"><strong>Report an Issue</strong></a> &middot;
-  <a href="https://github.com/prashanth-cn/cleantube-releases/discussions"><strong>Discussions</strong></a> &middot;
-  <a href="https://prashanth-cn.github.io/cleantube-releases/privacy.html"><strong>Privacy Policy</strong></a>
+  <a href="https://github.com/prashanth-cn/bentotube-releases/releases/latest"><strong>Latest Release</strong></a> &middot;
+  <a href="https://prashanth-cn.github.io/bentotube-releases/support.html#donate"><strong>Support</strong></a> &middot;
+  <a href="https://github.com/prashanth-cn/bentotube-releases/issues/new/choose"><strong>Report an Issue</strong></a> &middot;
+  <a href="https://github.com/prashanth-cn/bentotube-releases/discussions"><strong>Discussions</strong></a> &middot;
+  <a href="https://prashanth-cn.github.io/bentotube-releases/privacy.html"><strong>Privacy Policy</strong></a>
 </p>
 
 ---
@@ -33,24 +33,24 @@
 
 ## Manual Installation
 
-Download the latest archive from the [Releases](https://github.com/prashanth-cn/cleantube-releases/releases/latest) page:
+Download the latest archive from the [Releases](https://github.com/prashanth-cn/bentotube-releases/releases/latest) page:
 
 1. Download the Chrome ZIP archive and extract it to a local folder.
 2. Open `chrome://extensions` in Chrome 111+.
 3. Enable **Developer mode** in the top right.
 4. Click **Load unpacked** and select the extracted folder.
-5. Open YouTube, click the CleanTube toolbar icon, and select **Import subscriptions**.
+5. Open YouTube, click the BentoTube toolbar icon, and select **Import subscriptions**.
 
 ## Support and Contact
 
-- **Email:** [cleantube.support@gmail.com](mailto:cleantube.support@gmail.com)
-- **Bug reports and feature requests:** [GitHub Issues](https://github.com/prashanth-cn/cleantube-releases/issues/new/choose)
-- **General questions and theme sharing:** [GitHub Discussions](https://github.com/prashanth-cn/cleantube-releases/discussions)
-- **Support development:** [Support page](https://prashanth-cn.github.io/cleantube-releases/support.html#donate)
+- **Email:** [bentotube.support@gmail.com](mailto:bentotube.support@gmail.com)
+- **Bug reports and feature requests:** [GitHub Issues](https://github.com/prashanth-cn/bentotube-releases/issues/new/choose)
+- **General questions and theme sharing:** [GitHub Discussions](https://github.com/prashanth-cn/bentotube-releases/discussions)
+- **Support development:** [Support page](https://prashanth-cn.github.io/bentotube-releases/support.html#donate)
 
 ## Privacy
 
-CleanTube runs locally in your browser without developer-operated servers, accounts, or analytics.
+BentoTube runs locally in your browser without developer-operated servers, accounts, or analytics.
 
-- Web version: [Privacy Policy](https://prashanth-cn.github.io/cleantube-releases/privacy.html)
+- Web version: [Privacy Policy](https://prashanth-cn.github.io/bentotube-releases/privacy.html)
 - Markdown version: [PRIVACY.md](PRIVACY.md)
